@@ -1,0 +1,63 @@
+{
+  "politics": {
+    "emoji": "🏛️",
+    "label": "Politics",
+    "keywords": [
+      "INEC", "election", "senate", "house of representatives", "tinubu",
+      "governor", "atiku", "pdp", "apc", "labour party", "peter obi",
+      "minister", "impeach", "tribunal", "supreme court", "efcc", "dss",
+      "aso rock", "presidency", "national assembly", "budget", "policy",
+      "state government", "local government", "primaries", "by-election"
+    ]
+  },
+  "entertainment": {
+    "emoji": "🎵",
+    "label": "Entertainment",
+    "keywords": [
+      "burna boy", "wizkid", "davido", "tiwa savage", "asake", "rema",
+      "tems", "afrobeats", "nollywood", "grammy", "bet awards", "chart",
+      "album", "concert", "award", "amvca", "headies", "music video",
+      "ckay", "fireboy", "joeboy", "omah lay", "kizz daniel", "olamide",
+      "simi", "yemi alade", "tekno", "laycon", "afropop", "single", "tour"
+    ]
+  },
+  "bbnaija": {
+    "emoji": "📺",
+    "label": "Big Brother Naija",
+    "keywords": [
+      "big brother", "bbnaija", "housemate", "eviction", "head of house",
+      "nomination", "veto", "bbn", "big brother nigeria", "biggie",
+      "diary room", "arena games", "weekly task", "bbnaija season"
+    ]
+  },
+  "sports": {
+    "emoji": "⚽",
+    "label": "Sports",
+    "keywords": [
+      "super eagles", "afcon", "caf", "osimhen", "lookman", "fifa",
+      "world cup", "premier league", "champions league", "nba", "ufc",
+      "nff", "nigeria football", "finidi", "enyimba", "rangers fc",
+      "arsenal", "manchester united", "chelsea", "liverpool", "real madrid"
+    ]
+  },
+  "economy": {
+    "emoji": "💰",
+    "label": "Economy",
+    "keywords": [
+      "cbn", "naira", "exchange rate", "inflation", "fuel subsidy",
+      "petrol price", "nnpc", "forex", "interest rate", "mpc",
+      "cardoso", "devaluation", "gdp nigeria", "recession", "dangote",
+      "zenith bank", "gtbank", "access bank", "first bank", "nse", "ngx",
+      "dollar rate", "treasury bills", "imf nigeria", "world bank nigeria"
+    ]
+  },
+  "culture": {
+    "emoji": "🌍",
+    "label": "Culture & Trends",
+    "keywords": [
+      "trending", "viral", "twitter nigeria", "x nigeria", "reality tv",
+      "influencer", "social media", "challenge", "nigerian celebrity",
+      "lagos", "abuja", "gist", "beef", "fashion week nigeria"
+    ]
+  }
+}
